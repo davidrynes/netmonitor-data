@@ -1,250 +1,250 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "source": "https://online.netmonitor.cz/cz/aggregate/12836",
- "scraped_at": "2026-12-21T08:01:30+0100",
+ "scraped_at": "2026-12-22T08:01:29+0100",
  "overview": [
   {
    "rank": 1,
    "category": "Zpravodajství",
-   "real_users": 2604184,
-   "views": 18780848,
-   "time": "50y 261d",
-   "time_seconds": 1599350400,
-   "visits": 9246821
+   "real_users": 2696232,
+   "views": 18864495,
+   "time": "48y 244d",
+   "time_seconds": 1534809600,
+   "visits": 9631596
   },
   {
    "rank": 2,
    "category": "HP rozcestníků",
-   "real_users": 2253416,
-   "views": 18521593,
-   "time": "65y 115d",
-   "time_seconds": 2059776000,
-   "visits": 7611228
+   "real_users": 2434256,
+   "views": 20086139,
+   "time": "68y 283d",
+   "time_seconds": 2168899200,
+   "visits": 8221653
   },
   {
    "rank": 3,
    "category": "Komunikační služby",
-   "real_users": 1295448,
-   "views": 22877564,
-   "time": "15y 240d",
-   "time_seconds": 493776000,
-   "visits": 3539688
+   "real_users": 1338920,
+   "views": 25718397,
+   "time": "16y 250d",
+   "time_seconds": 526176000,
+   "visits": 3726331
   },
   {
    "rank": 4,
    "category": "Bulvární magazíny",
-   "real_users": 1181928,
-   "views": 5399218,
-   "time": "10y 191d",
-   "time_seconds": 331862400,
-   "visits": 2181214
+   "real_users": 1236136,
+   "views": 5466395,
+   "time": "11y 38d",
+   "time_seconds": 350179200,
+   "visits": 2338165
   },
   {
    "rank": 5,
-   "category": "Databáze a katalogy",
-   "real_users": 947144,
-   "views": 6830286,
-   "time": "9y 24d",
-   "time_seconds": 285897600,
-   "visits": 1691378
+   "category": "Magazíny zaměřené na ženy a módu",
+   "real_users": 1068408,
+   "views": 3913508,
+   "time": "8y 300d",
+   "time_seconds": 278208000,
+   "visits": 1885212
   },
   {
    "rank": 6,
-   "category": "Magazíny zaměřené na ženy a módu",
-   "real_users": 929016,
-   "views": 3180309,
-   "time": "7y 226d",
-   "time_seconds": 240278400,
-   "visits": 1592086
+   "category": "Databáze a katalogy",
+   "real_users": 1001088,
+   "views": 7134833,
+   "time": "9y 126d",
+   "time_seconds": 294710400,
+   "visits": 1800341
   },
   {
    "rank": 7,
    "category": "Sport",
-   "real_users": 875600,
-   "views": 4250079,
-   "time": "9y 27d",
-   "time_seconds": 286156800,
-   "visits": 1795497
+   "real_users": 959992,
+   "views": 5443222,
+   "time": "11y 118d",
+   "time_seconds": 357091200,
+   "visits": 2045400
   },
   {
    "rank": 8,
    "category": "Tv, rádia",
-   "real_users": 869352,
-   "views": 3766196,
-   "time": "43y 363d",
-   "time_seconds": 1387411200,
-   "visits": 1444410
+   "real_users": 844536,
+   "views": 3793477,
+   "time": "46y 270d",
+   "time_seconds": 1473984000,
+   "visits": 1456585
   },
   {
    "rank": 9,
    "category": "E-commerce - prodej",
-   "real_users": 695728,
-   "views": 3695168,
-   "time": "4y 236d",
-   "time_seconds": 146534400,
-   "visits": 1056021
+   "real_users": 748000,
+   "views": 4531732,
+   "time": "5y 314d",
+   "time_seconds": 184809600,
+   "visits": 1200486
   },
   {
    "rank": 10,
-   "category": "Ekonomika, finance, právo",
-   "real_users": 650584,
-   "views": 1476155,
-   "time": "3y 119d",
-   "time_seconds": 104889600,
-   "visits": 903469
+   "category": "Společenské magazíny",
+   "real_users": 615912,
+   "views": 1013653,
+   "time": "2y 151d",
+   "time_seconds": 76118400,
+   "visits": 784166
   },
   {
    "rank": 11,
    "category": "Vaření a recepty",
-   "real_users": 620840,
-   "views": 2136481,
-   "time": "6y 184d",
-   "time_seconds": 205113600,
-   "visits": 1056429
+   "real_users": 594088,
+   "views": 2194295,
+   "time": "6y 127d",
+   "time_seconds": 200188800,
+   "visits": 1059610
   },
   {
    "rank": 12,
-   "category": "Komunitní a teens servery, fotogalerie",
-   "real_users": 444048,
-   "views": 2223117,
-   "time": "6y 318d",
-   "time_seconds": 216691200,
-   "visits": 850801
+   "category": "Ekonomika, finance, právo",
+   "real_users": 587752,
+   "views": 1534231,
+   "time": "3y 45d",
+   "time_seconds": 98496000,
+   "visits": 798996
   },
   {
    "rank": 13,
-   "category": "Společenské magazíny",
-   "real_users": 442288,
-   "views": 758838,
-   "time": "1y 287d",
-   "time_seconds": 56332800,
-   "visits": 553864
+   "category": "Komunitní a teens servery, fotogalerie",
+   "real_users": 424864,
+   "views": 2212573,
+   "time": "6y 61d",
+   "time_seconds": 194486400,
+   "visits": 789109
   },
   {
    "rank": 14,
    "category": "Auto-Moto - obsah",
-   "real_users": 361504,
-   "views": 894429,
-   "time": "2y 58d",
-   "time_seconds": 68083200,
-   "visits": 513988
+   "real_users": 384560,
+   "views": 1025623,
+   "time": "2y 157d",
+   "time_seconds": 76636800,
+   "visits": 568755
   },
   {
    "rank": 15,
-   "category": "Zábava a hry",
-   "real_users": 246664,
-   "views": 710402,
-   "time": "1y 231d",
-   "time_seconds": 51494400,
-   "visits": 301833
+   "category": "Cestování - obsah",
+   "real_users": 260744,
+   "views": 511715,
+   "time": "1y 90d",
+   "time_seconds": 39312000,
+   "visits": 324683
   },
   {
    "rank": 16,
-   "category": "Dům a bydlení",
-   "real_users": 211552,
-   "views": 666503,
-   "time": "1y 212d",
-   "time_seconds": 49852800,
-   "visits": 264400
+   "category": "IT servery, mobilní a digitální technologie",
+   "real_users": 252120,
+   "views": 640249,
+   "time": "1y 54d",
+   "time_seconds": 36201600,
+   "visits": 317607
   },
   {
    "rank": 17,
-   "category": "IT servery, mobilní a digitální technologie",
-   "real_users": 193952,
-   "views": 536561,
-   "time": "1y 2d",
-   "time_seconds": 31708800,
-   "visits": 251651
+   "category": "Zábava a hry",
+   "real_users": 229328,
+   "views": 741592,
+   "time": "1y 199d",
+   "time_seconds": 48729600,
+   "visits": 286228
   },
   {
    "rank": 18,
-   "category": "Reality",
-   "real_users": 183480,
-   "views": 3753307,
-   "time": "2y 315d",
-   "time_seconds": 90288000,
-   "visits": 287874
+   "category": "Dům a bydlení",
+   "real_users": 203016,
+   "views": 542666,
+   "time": "1y 121d",
+   "time_seconds": 41990400,
+   "visits": 244433
   },
   {
    "rank": 19,
-   "category": "Cestování - obsah",
-   "real_users": 166848,
-   "views": 376914,
-   "time": "328d 15h",
-   "time_seconds": 28393200,
-   "visits": 218912
+   "category": "Reality",
+   "real_users": 197736,
+   "views": 4222396,
+   "time": "3y 36d",
+   "time_seconds": 97718400,
+   "visits": 298375
   },
   {
    "rank": 20,
    "category": "Hobby, zahrada a volný čas",
-   "real_users": 152592,
-   "views": 424630,
-   "time": "1y 18d",
-   "time_seconds": 33091200,
-   "visits": 194364
+   "real_users": 157872,
+   "views": 419437,
+   "time": "1y 3d",
+   "time_seconds": 31795200,
+   "visits": 200928
   },
   {
    "rank": 21,
    "category": "Auto-Moto - prodej",
-   "real_users": 111144,
-   "views": 2294661,
-   "time": "1y 304d",
-   "time_seconds": 57801600,
-   "visits": 189818
+   "real_users": 118888,
+   "views": 2519378,
+   "time": "1y 364d",
+   "time_seconds": 62985600,
+   "visits": 199525
   },
   {
    "rank": 22,
-   "category": "Zdraví",
-   "real_users": 64944,
-   "views": 122134,
-   "time": "142d 14h",
-   "time_seconds": 12319200,
-   "visits": 75123
+   "category": "Těhotenství a rodičovství",
+   "real_users": 66616,
+   "views": 295174,
+   "time": "174d 3h",
+   "time_seconds": 15044400,
+   "visits": 88488
   },
   {
    "rank": 23,
-   "category": "Těhotenství a rodičovství",
-   "real_users": 44088,
-   "views": 251754,
-   "time": "148d 19h",
-   "time_seconds": 12855600,
-   "visits": 67778
+   "category": "Zdraví",
+   "real_users": 65912,
+   "views": 145127,
+   "time": "134d 7h",
+   "time_seconds": 11602800,
+   "visits": 76993
   },
   {
    "rank": 24,
-   "category": "E-commerce - obsah",
-   "real_users": 12320,
-   "views": 102553,
-   "time": "42d 0h",
-   "time_seconds": 3628800,
-   "visits": 16064
+   "category": "Mužské magazíny o životním stylu",
+   "real_users": 19096,
+   "views": 308845,
+   "time": "68d 9h",
+   "time_seconds": 5907600,
+   "visits": 26108
   },
   {
    "rank": 25,
-   "category": "Mužské magazíny o životním stylu",
-   "real_users": 6776,
-   "views": 267866,
-   "time": "42d 2h",
-   "time_seconds": 3636000,
-   "visits": 12516
+   "category": "E-commerce - obsah",
+   "real_users": 15136,
+   "views": 130758,
+   "time": "50d 20h",
+   "time_seconds": 4392000,
+   "visits": 18553
   },
   {
    "rank": 26,
    "category": "Offline obchodování",
-   "real_users": 440,
-   "views": 5622,
-   "time": "1d 12h",
-   "time_seconds": 129600,
-   "visits": 1764
+   "real_users": 1496,
+   "views": 6207,
+   "time": "2d 9h",
+   "time_seconds": 205200,
+   "visits": 1896
   }
  ],
  "overview_total": {
   "rank": null,
   "category": "All",
-  "real_users": 4768192,
-  "views": 104018938,
-  "time": "245y 357d",
-  "time_seconds": 7757164800,
+  "real_users": 4908552,
+  "views": 113119634,
+  "time": "256y 131d",
+  "time_seconds": 8084534400,
   "visits": null
  },
  "categories": {
@@ -252,228 +252,228 @@
    "total": {
     "rank": null,
     "category": "All",
-    "real_users": 2604184,
-    "views": 18780848,
-    "time": "50y 261d",
-    "time_seconds": 1599350400,
+    "real_users": 2696232,
+    "views": 18864495,
+    "time": "48y 244d",
+    "time_seconds": 1534809600,
     "visits": null
    },
    "sites": [
     {
      "rank": 1,
      "name": "novinky.cz - rubrika Zpravodajstvi",
-     "real_users": 1452176,
-     "views": 6776622,
-     "time": "17y 68d",
-     "time_seconds": 541987200,
-     "visits": 3193147
+     "real_users": 1566488,
+     "views": 6572992,
+     "time": "14y 339d",
+     "time_seconds": 470793600,
+     "visits": 3388204
     },
     {
      "rank": 2,
      "name": "seznamzpravy.cz",
-     "real_users": 1087768,
-     "views": 2931215,
-     "time": "12y 228d",
-     "time_seconds": 398131200,
-     "visits": 1785318
+     "real_users": 1123408,
+     "views": 3133355,
+     "time": "12y 188d",
+     "time_seconds": 394675200,
+     "visits": 1923079
     },
     {
      "rank": 3,
-     "name": "Zpravodajství Deník",
-     "real_users": 459712,
-     "views": 1130303,
-     "time": "1y 354d",
-     "time_seconds": 62121600,
-     "visits": 590681
+     "name": "CNN Prima NEWS",
+     "real_users": 598840,
+     "views": 1401550,
+     "time": "3y 266d",
+     "time_seconds": 117590400,
+     "visits": 751794
     },
     {
      "rank": 4,
-     "name": "CNN Prima NEWS",
-     "real_users": 455136,
-     "views": 1098140,
-     "time": "2y 211d",
-     "time_seconds": 81302400,
-     "visits": 573676
+     "name": "TN.cz Zpravodajství",
+     "real_users": 474320,
+     "views": 946205,
+     "time": "1y 164d",
+     "time_seconds": 45705600,
+     "visits": 609597
     },
     {
      "rank": 5,
-     "name": "TN.cz Zpravodajství",
-     "real_users": 434984,
-     "views": 861186,
-     "time": "1y 147d",
-     "time_seconds": 44236800,
-     "visits": 559266
+     "name": "iDNES Zpravodajství",
+     "real_users": 404888,
+     "views": 2819392,
+     "time": "4y 272d",
+     "time_seconds": 149644800,
+     "visits": 851146
     },
     {
      "rank": 6,
-     "name": "iDNES Zpravodajství",
-     "real_users": 409904,
-     "views": 2942175,
-     "time": "4y 263d",
-     "time_seconds": 148867200,
-     "visits": 833860
+     "name": "Zpravodajství Deník",
+     "real_users": 377608,
+     "views": 1035776,
+     "time": "1y 223d",
+     "time_seconds": 50803200,
+     "visits": 494925
     },
     {
      "rank": 7,
      "name": "aktualne.cz - Zpravy",
-     "real_users": 338184,
-     "views": 699039,
-     "time": "2y 45d",
-     "time_seconds": 66960000,
-     "visits": 426913
+     "real_users": 293744,
+     "views": 615280,
+     "time": "1y 313d",
+     "time_seconds": 58579200,
+     "visits": 365047
     },
     {
      "rank": 8,
      "name": "forum24.cz",
-     "real_users": 214632,
-     "views": 570403,
-     "time": "2y 211d",
-     "time_seconds": 81302400,
-     "visits": 296847
+     "real_users": 232760,
+     "views": 603379,
+     "time": "2y 164d",
+     "time_seconds": 77241600,
+     "visits": 317550
     },
     {
      "rank": 9,
      "name": "Blesk.cz - Zprávy",
-     "real_users": 148544,
-     "views": 397319,
-     "time": "257d 21h",
-     "time_seconds": 22280400,
-     "visits": 176511
+     "real_users": 122496,
+     "views": 367070,
+     "time": "218d 22h",
+     "time_seconds": 18914400,
+     "visits": 152634
     },
     {
      "rank": 10,
      "name": "drbna.cz",
-     "real_users": 134200,
-     "views": 227113,
-     "time": "158d 8h",
-     "time_seconds": 13680000,
-     "visits": 150228
+     "real_users": 121176,
+     "views": 257725,
+     "time": "127d 19h",
+     "time_seconds": 11041200,
+     "visits": 133471
     },
     {
      "rank": 11,
      "name": "irozhlas.cz",
-     "real_users": 120384,
-     "views": 236483,
-     "time": "239d 8h",
-     "time_seconds": 20678400,
-     "visits": 146135
+     "real_users": 118888,
+     "views": 231375,
+     "time": "221d 4h",
+     "time_seconds": 19108800,
+     "visits": 143575
     },
     {
      "rank": 12,
      "name": "echo24.cz",
-     "real_users": 103928,
-     "views": 172721,
-     "time": "160d 10h",
-     "time_seconds": 13860000,
-     "visits": 121486
+     "real_users": 70840,
+     "views": 118790,
+     "time": "109d 8h",
+     "time_seconds": 9446400,
+     "visits": 79900
     },
     {
      "rank": 13,
      "name": "CT 24",
-     "real_users": 58784,
-     "views": 151926,
-     "time": "1y 278d",
-     "time_seconds": 55555200,
-     "visits": 78435
+     "real_users": 62656,
+     "views": 154040,
+     "time": "1y 313d",
+     "time_seconds": 58579200,
+     "visits": 79672
     },
     {
      "rank": 14,
-     "name": "nasregion.cz",
-     "real_users": 44000,
-     "views": 61381,
-     "time": "53d 10h",
-     "time_seconds": 4615200,
-     "visits": 48105
+     "name": "extra.cz Zprávy",
+     "real_users": 55176,
+     "views": 140591,
+     "time": "65d 3h",
+     "time_seconds": 5626800,
+     "visits": 56228
     },
     {
      "rank": 15,
      "name": "Lidovky zpravodajství",
-     "real_users": 41096,
-     "views": 165163,
-     "time": "183d 23h",
-     "time_seconds": 15894000,
-     "visits": 58923
+     "real_users": 54472,
+     "views": 140896,
+     "time": "157d 17h",
+     "time_seconds": 13626000,
+     "visits": 65696
     },
     {
      "rank": 16,
-     "name": "extra.cz Zprávy",
-     "real_users": 38456,
-     "views": 108249,
-     "time": "44d 4h",
-     "time_seconds": 3816000,
-     "visits": 40447
+     "name": "armadnizpravodaj.cz",
+     "real_users": 45232,
+     "views": 80504,
+     "time": "142d 21h",
+     "time_seconds": 12344400,
+     "visits": 55618
     },
     {
      "rank": 17,
-     "name": "Tiscali zprávy",
-     "real_users": 32208,
-     "views": 53751,
-     "time": "40d 15h",
-     "time_seconds": 3510000,
-     "visits": 35579
+     "name": "prahain.cz",
+     "real_users": 43736,
+     "views": 71533,
+     "time": "61d 12h",
+     "time_seconds": 5313600,
+     "visits": 51426
     },
     {
      "rank": 18,
-     "name": "armadnizpravodaj.cz",
-     "real_users": 30008,
-     "views": 44597,
-     "time": "63d 22h",
-     "time_seconds": 5522400,
-     "visits": 33979
+     "name": "Tiscali zprávy",
+     "real_users": 27456,
+     "views": 49836,
+     "time": "31d 12h",
+     "time_seconds": 2721600,
+     "visits": 34739
     },
     {
      "rank": 19,
-     "name": "ceskenoviny.cz",
-     "real_users": 24024,
-     "views": 34058,
-     "time": "27d 13h",
-     "time_seconds": 2379600,
-     "visits": 25164
+     "name": "reflex.cz",
+     "real_users": 24464,
+     "views": 58162,
+     "time": "92d 19h",
+     "time_seconds": 8017200,
+     "visits": 28486
     },
     {
      "rank": 20,
-     "name": "reflex.cz",
-     "real_users": 22704,
-     "views": 63778,
-     "time": "96d 22h",
-     "time_seconds": 8373600,
-     "visits": 32893
+     "name": "ceskenoviny.cz",
+     "real_users": 14168,
+     "views": 22183,
+     "time": "16d 2h",
+     "time_seconds": 1389600,
+     "visits": 15950
     },
     {
      "rank": 21,
-     "name": "prahain.cz",
-     "real_users": 20768,
-     "views": 30840,
-     "time": "23d 9h",
-     "time_seconds": 2019600,
-     "visits": 22441
+     "name": "nasregion.cz",
+     "real_users": 13904,
+     "views": 19617,
+     "time": "17d 16h",
+     "time_seconds": 1526400,
+     "visits": 15494
     },
     {
      "rank": 22,
      "name": "ekolist.cz",
-     "real_users": 7568,
-     "views": 14041,
-     "time": "15d 20h",
-     "time_seconds": 1368000,
-     "visits": 10027
+     "real_users": 10120,
+     "views": 17194,
+     "time": "16d 8h",
+     "time_seconds": 1411200,
+     "visits": 12933
     },
     {
      "rank": 23,
      "name": "tydenikpolicie.cz",
-     "real_users": 5896,
-     "views": 9978,
-     "time": "5d 9h",
-     "time_seconds": 464400,
-     "visits": 6464
+     "real_users": 2904,
+     "views": 6653,
+     "time": "3d 6h",
+     "time_seconds": 280800,
+     "visits": 4140
     },
     {
      "rank": 24,
      "name": "publico.cz",
      "real_users": 264,
-     "views": 369,
-     "time": "5h 49m 59s",
-     "time_seconds": 20999,
-     "visits": 295
+     "views": 395,
+     "time": "5h 0m 2s",
+     "time_seconds": 18002,
+     "visits": 294
     }
    ]
   },
@@ -481,156 +481,156 @@
    "total": {
     "rank": null,
     "category": "All",
-    "real_users": 875600,
-    "views": 4250079,
-    "time": "9y 27d",
-    "time_seconds": 286156800,
+    "real_users": 959992,
+    "views": 5443222,
+    "time": "11y 118d",
+    "time_seconds": 357091200,
     "visits": null
    },
    "sites": [
     {
      "rank": 1,
      "name": "sport.cz",
-     "real_users": 647416,
-     "views": 2651090,
-     "time": "4y 326d",
-     "time_seconds": 154310400,
-     "visits": 1191465
+     "real_users": 717816,
+     "views": 3811017,
+     "time": "6y 123d",
+     "time_seconds": 199843200,
+     "visits": 1371819
     },
     {
      "rank": 2,
-     "name": "aktualne.cz - Sport",
-     "real_users": 124432,
-     "views": 170264,
-     "time": "189d 6h",
-     "time_seconds": 16351200,
-     "visits": 132698
+     "name": "Blesk.cz - iSport",
+     "real_users": 147928,
+     "views": 524703,
+     "time": "268d 14h",
+     "time_seconds": 23205600,
+     "visits": 192587
     },
     {
      "rank": 3,
      "name": "iDNES Sport",
-     "real_users": 83072,
-     "views": 311892,
-     "time": "210d 3h",
-     "time_seconds": 18154800,
-     "visits": 120052
+     "real_users": 91432,
+     "views": 375466,
+     "time": "235d 21h",
+     "time_seconds": 20379600,
+     "visits": 135053
     },
     {
      "rank": 4,
-     "name": "Blesk.cz - iSport",
-     "real_users": 77440,
-     "views": 523341,
-     "time": "167d 1h",
-     "time_seconds": 14432400,
-     "visits": 120630
+     "name": "aktualne.cz - Sport",
+     "real_users": 81136,
+     "views": 121423,
+     "time": "145d 1h",
+     "time_seconds": 12531600,
+     "visits": 93242
     },
     {
      "rank": 5,
      "name": "hokej.cz",
-     "real_users": 48752,
-     "views": 193240,
-     "time": "186d 10h",
-     "time_seconds": 16106400,
-     "visits": 64559
+     "real_users": 64592,
+     "views": 231943,
+     "time": "140d 8h",
+     "time_seconds": 12124800,
+     "visits": 86200
     },
     {
      "rank": 6,
      "name": "Nova Sport",
-     "real_users": 36432,
-     "views": 47930,
-     "time": "31d 15h",
-     "time_seconds": 2732400,
-     "visits": 39688
+     "real_users": 40040,
+     "views": 51181,
+     "time": "26d 10h",
+     "time_seconds": 2282400,
+     "visits": 43820
     },
     {
      "rank": 7,
      "name": "CT sport",
-     "real_users": 30448,
-     "views": 118480,
-     "time": "1y 144d",
-     "time_seconds": 43977600,
-     "visits": 52884
+     "real_users": 34232,
+     "views": 122450,
+     "time": "2y 39d",
+     "time_seconds": 66441600,
+     "visits": 59213
     },
     {
      "rank": 8,
      "name": "footballclub.cz",
-     "real_users": 23848,
-     "views": 55924,
-     "time": "88d 14h",
-     "time_seconds": 7653600,
-     "visits": 26040
+     "real_users": 15400,
+     "views": 35000,
+     "time": "54d 22h",
+     "time_seconds": 4744800,
+     "visits": 16470
     },
     {
      "rank": 9,
      "name": "onlajny.com",
-     "real_users": 13728,
-     "views": 85179,
-     "time": "109d 4h",
-     "time_seconds": 9432000,
-     "visits": 24900
+     "real_users": 11880,
+     "views": 70693,
+     "time": "89d 14h",
+     "time_seconds": 7740000,
+     "visits": 21368
     },
     {
      "rank": 10,
      "name": "nhl.cz",
-     "real_users": 7480,
-     "views": 79006,
-     "time": "31d 1h",
-     "time_seconds": 2682000,
-     "visits": 18151
+     "real_users": 9064,
+     "views": 80591,
+     "time": "31d 14h",
+     "time_seconds": 2728800,
+     "visits": 18992
     },
     {
      "rank": 11,
      "name": "sparta.cz",
-     "real_users": 2552,
-     "views": 6811,
-     "time": "2d 10h",
-     "time_seconds": 208800,
-     "visits": 3164
+     "real_users": 4312,
+     "views": 10987,
+     "time": "55d 8h",
+     "time_seconds": 4780800,
+     "visits": 5227
     },
     {
      "rank": 12,
      "name": "fkpardubice.cz",
-     "real_users": 440,
-     "views": 1698,
-     "time": "9h 10m 0s",
-     "time_seconds": 33000,
-     "visits": 501
+     "real_users": 528,
+     "views": 2035,
+     "time": "15h 0m 1s",
+     "time_seconds": 54001,
+     "visits": 541
     },
     {
      "rank": 13,
-     "name": "hcsparta.cz",
-     "real_users": 264,
-     "views": 733,
-     "time": "3h 20m 1s",
-     "time_seconds": 12001,
-     "visits": 132
+     "name": "mmamag.cz",
+     "real_users": 528,
+     "views": 593,
+     "time": "9h 10m 0s",
+     "time_seconds": 33000,
+     "visits": 517
     },
     {
      "rank": 14,
-     "name": "icearena.cz",
+     "name": "hcsparta.cz",
      "real_users": 264,
-     "views": 3501,
-     "time": "14h 10m 0s",
-     "time_seconds": 51000,
-     "visits": 3
+     "views": 686,
+     "time": "50m 1s",
+     "time_seconds": 3001,
+     "visits": 143
     },
     {
      "rank": 15,
-     "name": "mmamag.cz",
+     "name": "icearena.cz",
      "real_users": 264,
-     "views": 493,
-     "time": "11h 40m 0s",
-     "time_seconds": 42000,
-     "visits": 438
+     "views": 3736,
+     "time": "1d 1h",
+     "time_seconds": 90000,
+     "visits": 3
     },
     {
      "rank": 16,
      "name": "hcletci.cz",
      "real_users": 176,
-     "views": 496,
-     "time": "2h 29m 59s",
-     "time_seconds": 8999,
-     "visits": 194
+     "views": 716,
+     "time": "3h 19m 59s",
+     "time_seconds": 11999,
+     "visits": 206
     }
    ]
   },
@@ -638,75 +638,75 @@
    "total": {
     "rank": null,
     "category": "All",
-    "real_users": 1181928,
-    "views": 5399218,
-    "time": "10y 191d",
-    "time_seconds": 331862400,
+    "real_users": 1236136,
+    "views": 5466395,
+    "time": "11y 38d",
+    "time_seconds": 350179200,
     "visits": null
    },
    "sites": [
     {
      "rank": 1,
      "name": "super.cz",
-     "real_users": 978120,
-     "views": 3567333,
-     "time": "8y 60d",
-     "time_seconds": 257472000,
-     "visits": 1632660
+     "real_users": 1014288,
+     "views": 3707903,
+     "time": "8y 205d",
+     "time_seconds": 270000000,
+     "visits": 1724322
     },
     {
      "rank": 2,
      "name": "extra.cz - Other",
-     "real_users": 188408,
-     "views": 772946,
-     "time": "338d 0h",
-     "time_seconds": 29203200,
-     "visits": 222741
+     "real_users": 276848,
+     "views": 810348,
+     "time": "1y 163d",
+     "time_seconds": 45619200,
+     "visits": 329908
     },
     {
      "rank": 3,
      "name": "Blesk.cz - Celebrity",
-     "real_users": 147312,
-     "views": 570915,
-     "time": "317d 0h",
-     "time_seconds": 27388800,
-     "visits": 182354
+     "real_users": 132352,
+     "views": 535652,
+     "time": "241d 0h",
+     "time_seconds": 20822400,
+     "visits": 167056
     },
     {
      "rank": 4,
      "name": "ahaonline.cz",
-     "real_users": 77616,
-     "views": 223673,
-     "time": "110d 13h",
-     "time_seconds": 9550800,
-     "visits": 94549
+     "real_users": 65296,
+     "views": 176421,
+     "time": "91d 19h",
+     "time_seconds": 7930800,
+     "visits": 74585
     },
     {
      "rank": 5,
      "name": "expres.cz",
-     "real_users": 39072,
-     "views": 262768,
-     "time": "94d 17h",
-     "time_seconds": 8182800,
-     "visits": 48109
+     "real_users": 33704,
+     "views": 234201,
+     "time": "65d 20h",
+     "time_seconds": 5688000,
+     "visits": 41327
     },
     {
      "rank": 6,
      "name": "nasehvezdy.cz",
-     "real_users": 792,
-     "views": 1579,
-     "time": "13h 20m 0s",
-     "time_seconds": 48000,
-     "visits": 796
+     "real_users": 616,
+     "views": 1845,
+     "time": "19h 59m 59s",
+     "time_seconds": 71999,
+     "visits": 949
     },
     {
      "rank": 7,
      "name": "mojecelebrity.cz",
      "real_users": 176,
-     "views": 4,
+     "views": 24,
      "time": "1s",
      "time_seconds": 1,
-     "visits": 4
+     "visits": 18
     }
    ]
   },
@@ -714,138 +714,138 @@
    "total": {
     "rank": null,
     "category": "All",
-    "real_users": 361504,
-    "views": 894429,
-    "time": "2y 58d",
-    "time_seconds": 68083200,
+    "real_users": 384560,
+    "views": 1025623,
+    "time": "2y 157d",
+    "time_seconds": 76636800,
     "visits": null
    },
    "sites": [
     {
      "rank": 1,
      "name": "garaz.cz",
-     "real_users": 180224,
-     "views": 332178,
-     "time": "1y 51d",
-     "time_seconds": 35942400,
-     "visits": 221406
+     "real_users": 215776,
+     "views": 406128,
+     "time": "1y 135d",
+     "time_seconds": 43200000,
+     "visits": 268660
     },
     {
      "rank": 2,
      "name": "novinky.cz - rubrika AutoMoto",
-     "real_users": 54736,
-     "views": 71958,
-     "time": "50d 15h",
-     "time_seconds": 4374000,
-     "visits": 61728
+     "real_users": 54472,
+     "views": 69143,
+     "time": "58d 8h",
+     "time_seconds": 5040000,
+     "visits": 59976
     },
     {
      "rank": 3,
      "name": "auto.cz",
-     "real_users": 41272,
-     "views": 157340,
-     "time": "80d 0h",
-     "time_seconds": 6912000,
-     "visits": 48784
+     "real_users": 46112,
+     "views": 169269,
+     "time": "87d 0h",
+     "time_seconds": 7516800,
+     "visits": 52826
     },
     {
      "rank": 4,
      "name": "autozive.cz",
-     "real_users": 36960,
-     "views": 49753,
-     "time": "41d 15h",
-     "time_seconds": 3596400,
-     "visits": 41670
+     "real_users": 36080,
+     "views": 49689,
+     "time": "48d 7h",
+     "time_seconds": 4172400,
+     "visits": 40326
     },
     {
      "rank": 5,
-     "name": "autosalon.tv",
-     "real_users": 27192,
-     "views": 57221,
-     "time": "35d 10h",
-     "time_seconds": 3060000,
-     "visits": 28055
+     "name": "auto-mania.cz",
+     "real_users": 25344,
+     "views": 43204,
+     "time": "38d 16h",
+     "time_seconds": 3340800,
+     "visits": 31724
     },
     {
      "rank": 6,
-     "name": "auto-mania.cz",
-     "real_users": 26576,
-     "views": 38650,
-     "time": "33d 7h",
-     "time_seconds": 2876400,
-     "visits": 29960
+     "name": "autorevue.cz",
+     "real_users": 25256,
+     "views": 119854,
+     "time": "29d 17h",
+     "time_seconds": 2566800,
+     "visits": 28963
     },
     {
      "rank": 7,
-     "name": "autojournal.cz",
-     "real_users": 15752,
-     "views": 25260,
-     "time": "26d 20h",
-     "time_seconds": 2318400,
-     "visits": 18933
+     "name": "autosalon.tv",
+     "real_users": 20680,
+     "views": 41716,
+     "time": "26d 12h",
+     "time_seconds": 2289600,
+     "visits": 20862
     },
     {
      "rank": 8,
-     "name": "autorevue.cz",
-     "real_users": 15400,
-     "views": 74058,
-     "time": "21d 13h",
-     "time_seconds": 1861200,
-     "visits": 16650
+     "name": "autojournal.cz",
+     "real_users": 16808,
+     "views": 28798,
+     "time": "31d 12h",
+     "time_seconds": 2721600,
+     "visits": 18613
     },
     {
      "rank": 9,
      "name": "Denik.cz Auto",
-     "real_users": 14344,
-     "views": 23788,
-     "time": "38d 13h",
-     "time_seconds": 3330000,
-     "visits": 17232
+     "real_users": 16104,
+     "views": 22827,
+     "time": "24d 23h",
+     "time_seconds": 2156400,
+     "visits": 18145
     },
     {
      "rank": 10,
      "name": "autoweb.cz",
-     "real_users": 12320,
-     "views": 25458,
-     "time": "17d 20h",
-     "time_seconds": 1540800,
-     "visits": 14678
+     "real_users": 12584,
+     "views": 22700,
+     "time": "15d 15h",
+     "time_seconds": 1350000,
+     "visits": 12847
     },
     {
      "rank": 11,
      "name": "iDNES Auto",
-     "real_users": 6424,
-     "views": 24615,
-     "time": "19d 21h",
-     "time_seconds": 1717200,
-     "visits": 7756
+     "real_users": 6688,
+     "views": 36737,
+     "time": "17d 17h",
+     "time_seconds": 1530000,
+     "visits": 8021
     },
     {
      "rank": 12,
-     "name": "zakruta.cz",
-     "real_users": 1496,
-     "views": 7968,
-     "time": "1d 18h",
-     "time_seconds": 151200,
-     "visits": 4029
+     "name": "skodahome.cz",
+     "real_users": 2904,
+     "views": 6831,
+     "time": "5d 23h",
+     "time_seconds": 514800,
+     "visits": 3296
     },
     {
      "rank": 13,
-     "name": "skodahome.cz",
-     "real_users": 264,
-     "views": 6002,
-     "time": "4d 8h",
-     "time_seconds": 374400,
-     "visits": 2932
+     "name": "zakruta.cz",
+     "real_users": 2024,
+     "views": 8569,
+     "time": "2d 22h",
+     "time_seconds": 252000,
+     "visits": 4365
     },
     {
      "rank": 14,
      "name": "TN.cz - Auto",
      "real_users": 264,
-     "views": 178,
-     "time": "50m 1s",
-     "time_seconds": 3001,
-     "visits": 172
+     "views": 156,
+     "time": "2h 30m 1s",
+     "time_seconds": 9001,
+     "visits": 133
     }
    ]
   },
@@ -853,246 +853,246 @@
    "total": {
     "rank": null,
     "category": "All",
-    "real_users": 929016,
-    "views": 3180309,
-    "time": "7y 226d",
-    "time_seconds": 240278400,
+    "real_users": 1068408,
+    "views": 3913508,
+    "time": "8y 300d",
+    "time_seconds": 278208000,
     "visits": null
    },
    "sites": [
     {
      "rank": 1,
      "name": "prozeny.cz",
-     "real_users": 468688,
-     "views": 996930,
-     "time": "3y 77d",
-     "time_seconds": 101260800,
-     "visits": 620268
+     "real_users": 487344,
+     "views": 1067777,
+     "time": "3y 21d",
+     "time_seconds": 96422400,
+     "visits": 658852
     },
     {
      "rank": 2,
      "name": "novinky.cz - rubrika Lifestyle",
-     "real_users": 295856,
-     "views": 430328,
-     "time": "1y 153d",
-     "time_seconds": 44755200,
-     "visits": 342559
+     "real_users": 456808,
+     "views": 650690,
+     "time": "2y 187d",
+     "time_seconds": 79228800,
+     "visits": 542200
     },
     {
      "rank": 3,
-     "name": "prima-zeny.cz",
-     "real_users": 65120,
-     "views": 181984,
-     "time": "108d 9h",
-     "time_seconds": 9363600,
-     "visits": 75213
+     "name": "iglanc.cz",
+     "real_users": 88088,
+     "views": 196400,
+     "time": "96d 16h",
+     "time_seconds": 8352000,
+     "visits": 94325
     },
     {
      "rank": 4,
-     "name": "iglanc.cz",
-     "real_users": 65032,
-     "views": 130151,
-     "time": "77d 1h",
-     "time_seconds": 6656400,
-     "visits": 71224
+     "name": "vlasta.cz",
+     "real_users": 68112,
+     "views": 159827,
+     "time": "136d 22h",
+     "time_seconds": 11829600,
+     "visits": 79441
     },
     {
      "rank": 5,
-     "name": "lifee.cz",
-     "real_users": 59312,
-     "views": 195718,
-     "time": "201d 16h",
-     "time_seconds": 17424000,
-     "visits": 70359
+     "name": "marianne.cz",
+     "real_users": 63800,
+     "views": 125569,
+     "time": "98d 4h",
+     "time_seconds": 8481600,
+     "visits": 72805
     },
     {
      "rank": 6,
-     "name": "marianne.cz",
-     "real_users": 51392,
-     "views": 106810,
-     "time": "70d 9h",
-     "time_seconds": 6080400,
-     "visits": 58523
+     "name": "aktualne.cz - Zena",
+     "real_users": 59048,
+     "views": 147097,
+     "time": "146d 2h",
+     "time_seconds": 12621600,
+     "visits": 67412
     },
     {
      "rank": 7,
-     "name": "vlasta.cz",
-     "real_users": 51040,
-     "views": 117839,
-     "time": "94d 14h",
-     "time_seconds": 8172000,
-     "visits": 57691
+     "name": "lifee.cz",
+     "real_users": 53152,
+     "views": 190072,
+     "time": "158d 2h",
+     "time_seconds": 13658400,
+     "visits": 61262
     },
     {
      "rank": 8,
-     "name": "aktualne.cz - Zena",
-     "real_users": 46288,
-     "views": 149238,
-     "time": "125d 4h",
-     "time_seconds": 10814400,
-     "visits": 54128
+     "name": "prima-zeny.cz",
+     "real_users": 52624,
+     "views": 118559,
+     "time": "75d 9h",
+     "time_seconds": 6512400,
+     "visits": 55723
     },
     {
      "rank": 9,
-     "name": "svetzeny.cz",
-     "real_users": 38456,
-     "views": 72178,
-     "time": "75d 14h",
-     "time_seconds": 6530400,
-     "visits": 45102
+     "name": "iDNES Onadnes",
+     "real_users": 46728,
+     "views": 664467,
+     "time": "130d 10h",
+     "time_seconds": 11268000,
+     "visits": 54405
     },
     {
      "rank": 10,
-     "name": "iDNES Onadnes",
-     "real_users": 38104,
-     "views": 300553,
-     "time": "90d 15h",
-     "time_seconds": 7830000,
-     "visits": 41756
+     "name": "kafe.cz",
+     "real_users": 40304,
+     "views": 116178,
+     "time": "133d 20h",
+     "time_seconds": 11563200,
+     "visits": 44715
     },
     {
      "rank": 11,
      "name": "zena-in.cz",
-     "real_users": 33352,
-     "views": 119951,
-     "time": "66d 6h",
-     "time_seconds": 5724000,
-     "visits": 36575
+     "real_users": 38632,
+     "views": 130496,
+     "time": "62d 4h",
+     "time_seconds": 5371200,
+     "visits": 44389
     },
     {
      "rank": 12,
-     "name": "jsmekocky.cz",
-     "real_users": 19624,
-     "views": 25175,
-     "time": "23d 10h",
-     "time_seconds": 2023200,
-     "visits": 20112
+     "name": "svetzeny.cz",
+     "real_users": 22880,
+     "views": 45166,
+     "time": "39d 9h",
+     "time_seconds": 3402000,
+     "visits": 24864
     },
     {
      "rank": 13,
      "name": "Blesk pro ženy",
-     "real_users": 17600,
-     "views": 101405,
-     "time": "26d 19h",
-     "time_seconds": 2314800,
-     "visits": 20123
+     "real_users": 20416,
+     "views": 113678,
+     "time": "29d 14h",
+     "time_seconds": 2556000,
+     "visits": 21065
     },
     {
      "rank": 14,
-     "name": "zeny.cz",
-     "real_users": 15664,
-     "views": 28523,
-     "time": "25d 8h",
-     "time_seconds": 2188800,
-     "visits": 17175
+     "name": "vogue.cz",
+     "real_users": 13904,
+     "views": 57235,
+     "time": "18d 1h",
+     "time_seconds": 1558800,
+     "visits": 14336
     },
     {
      "rank": 15,
-     "name": "vogue.cz",
-     "real_users": 14344,
-     "views": 70537,
-     "time": "19d 14h",
-     "time_seconds": 1692000,
-     "visits": 14707
+     "name": "elle.cz",
+     "real_users": 13024,
+     "views": 16726,
+     "time": "10d 5h",
+     "time_seconds": 882000,
+     "visits": 13056
     },
     {
      "rank": 16,
-     "name": "heroine.cz",
-     "real_users": 10560,
-     "views": 30399,
-     "time": "17d 13h",
-     "time_seconds": 1515600,
-     "visits": 10666
+     "name": "zeny.cz",
+     "real_users": 9768,
+     "views": 21895,
+     "time": "18d 23h",
+     "time_seconds": 1638000,
+     "visits": 12689
     },
     {
      "rank": 17,
-     "name": "kafe.cz",
-     "real_users": 10120,
-     "views": 49463,
-     "time": "41d 20h",
-     "time_seconds": 3614400,
-     "visits": 13425
+     "name": "heroine.cz",
+     "real_users": 8976,
+     "views": 24794,
+     "time": "13d 7h",
+     "time_seconds": 1148400,
+     "visits": 10040
     },
     {
      "rank": 18,
-     "name": "damskydenik.cz",
-     "real_users": 6424,
-     "views": 7347,
-     "time": "3d 15h",
-     "time_seconds": 313200,
-     "visits": 6838
+     "name": "dama.cz",
+     "real_users": 4664,
+     "views": 25282,
+     "time": "5d 15h",
+     "time_seconds": 486000,
+     "visits": 4976
     },
     {
      "rank": 19,
-     "name": "elle.cz",
-     "real_users": 5456,
-     "views": 9532,
-     "time": "6d 19h",
-     "time_seconds": 586800,
-     "visits": 6466
+     "name": "damskydenik.cz",
+     "real_users": 2200,
+     "views": 3922,
+     "time": "2d 14h",
+     "time_seconds": 223200,
+     "visits": 3546
     },
     {
      "rank": 20,
-     "name": "dama.cz",
-     "real_users": 2200,
-     "views": 15999,
-     "time": "5d 16h",
-     "time_seconds": 489600,
-     "visits": 4089
+     "name": "omlazeni.cz",
+     "real_users": 792,
+     "views": 1372,
+     "time": "21h 40m 0s",
+     "time_seconds": 78000,
+     "visits": 771
     },
     {
      "rank": 21,
      "name": "chytrazena.cz",
-     "real_users": 968,
-     "views": 34142,
-     "time": "5d 7h",
-     "time_seconds": 457200,
-     "visits": 1502
+     "real_users": 704,
+     "views": 31698,
+     "time": "6d 18h",
+     "time_seconds": 583200,
+     "visits": 1537
     },
     {
      "rank": 22,
-     "name": "iluxus.cz",
+     "name": "modnipeklo.cz",
      "real_users": 264,
-     "views": 169,
-     "time": "3h 20m 1s",
-     "time_seconds": 12001,
-     "visits": 139
+     "views": 351,
+     "time": "4h 10m 0s",
+     "time_seconds": 15000,
+     "visits": 170
     },
     {
      "rank": 23,
-     "name": "omlazeni.cz",
+     "name": "burdastyle.cz",
      "real_users": 264,
-     "views": 1367,
-     "time": "1d 6h",
-     "time_seconds": 108000,
-     "visits": 743
+     "views": 1146,
+     "time": "20h 49m 59s",
+     "time_seconds": 74999,
+     "visits": 292
     },
     {
      "rank": 24,
-     "name": "modnipeklo.cz",
+     "name": "jsmekocky.cz",
      "real_users": 264,
-     "views": 304,
-     "time": "3h 20m 1s",
-     "time_seconds": 12001,
-     "visits": 186
+     "views": 774,
+     "time": "17h 30m 0s",
+     "time_seconds": 63000,
+     "visits": 599
     },
     {
      "rank": 25,
-     "name": "burdastyle.cz",
-     "real_users": 264,
-     "views": 1687,
-     "time": "17h 30m 0s",
-     "time_seconds": 63000,
-     "visits": 466
+     "name": "iluxus.cz",
+     "real_users": 176,
+     "views": 166,
+     "time": "50m 0s",
+     "time_seconds": 3000,
+     "visits": 121
     },
     {
      "rank": 26,
      "name": "damskaliga.cz",
-     "real_users": 264,
-     "views": 222,
-     "time": "5h 0m 0s",
-     "time_seconds": 18000,
-     "visits": 172
+     "real_users": 176,
+     "views": 216,
+     "time": "2h 30m 0s",
+     "time_seconds": 9000,
+     "visits": 152
     }
    ]
   }
